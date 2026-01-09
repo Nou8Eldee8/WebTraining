@@ -1,0 +1,55 @@
+// Testimonials Carousel
+let currentTestimonial = 0;
+const testimonialCards = document.querySelectorAll('.testimonial-card');
+const dotsContainer = document.querySelector('.carousel-dots');
+const prevBtn = document.querySelector('.prev-btn');
+const nextBtn = document.querySelector('.next-btn');
+
+// Create dots
+if (dotsContainer && testimonialCards.length > 0) {
+    testimonialCards.forEach((_, index) => {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (index === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToTestimonial(index));
+        dotsContainer.appendChild(dot);
+    });
+}
+
+function showTestimonial(index) {
+    testimonialCards.forEach((card, i) => {
+        card.classList.remove('active');
+        if (i === index) {
+            card.classList.add('active');
+        }
+    });
+
+    const dots = document.querySelectorAll('.dot');
+    dots.forEach((dot, i) => {
+        dot.classList.remove('active');
+        if (i === index) {
+            dot.classList.add('active');
+        }
+    });
+}
+
+function goToTestimonial(index) {
+    currentTestimonial = index;
+    showTestimonial(currentTestimonial);
+}
+
+function nextTestimonial() {
+    currentTestimonial = (currentTestimonial + 1) % testimonialCards.length;
+    showTestimonial(currentTestimonial);
+}
+
+function prevTestimonial() {
+    currentTestimonial = (currentTestimonial - 1 + testimonialCards.length) % testimonialCards.length;
+    showTestimonial(currentTestimonial);
+}
+
+if (nextBtn) nextBtn.addEventListener('click', nextTestimonial);
+if (prevBtn) prevBtn.addEventListener('click', prevTestimonial);
+
+// Auto-advance carousel every 5 seconds
+setInterval(nextTestimonial, 5000);

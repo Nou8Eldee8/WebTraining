@@ -1,0 +1,407 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandria Grand Hotel - Est. 1892</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Manrope:wght@400;500;600;700&family=Playfair+Display+SC&family=Raleway:wght@400;700&family=Roslindale:wght@700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">Le Metropole</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Location</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions" style="display: flex; align-items: center; gap: 20px;">
+                <a href="#" class="btn btn-primary" style="margin-top: 0;">Book Now</a>
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero"
+            style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('625447959.jpg'); background-size: cover; background-position: center;">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="subtitle">Since 1892</span>
+                    <h1>Find Your Perfect Stay – Unwind in Comfort, Anywhere</h1>
+                    <p>Discover handpicked stays that combine comfort, style, and unforgettable experiences. Experience
+                        the grandeur of Mediterranean luxury in the heart of Alexandria.</p>
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-us" style="padding: 80px 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">About Us</span>
+                    <h2>Who We Are: Crafting Memorable Stays, One Destination at a Time</h2>
+                </div>
+                <div class="about-content"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center;">
+                    <div class="about-text">
+                        <p>At our core, we believe that every journey deserves a place that feels like home. With a
+                            passion for quality and personalized experiences, we carefully curate a selection of stays
+                            that cater to every traveler’s needs, from cozy retreats to luxury escapes.</p>
+                        <p style="margin-top: 20px;">Established in 1892, our hotel stands as a historic landmark on the
+                            Mediterranean coast. Our commitment is to provide not just a place to stay, but a
+                            destination where memories are made, ensuring comfort, convenience, and an exceptional
+                            experience at every step of your journey.</p>
+                        <div class="stats" style="margin-top: 30px; display: flex; gap: 20px;">
+                            <div class="stat-item">
+                                <h3 style="font-size: 48px; color: var(--accent-color);">132</h3>
+                                <p>Years of experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="lobby.jpeg" alt="Historic Lobby" style="width: 100%; border-radius: 10px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="image-grid-section" style="padding: 80px 0;">
+            <div class="container">
+                <div class="image-grid">
+                    <div class="grid-item">
+                        <img src="grid_hallway.png" alt="Historic Hallway" loading="lazy">
+                        <div class="grid-label">Hallway</div>
+                    </div>
+                    <div class="grid-item">
+                        <img src="grid_balcony_view.png" alt="Balcony View" loading="lazy">
+                        <div class="grid-label">Balcony View</div>
+                    </div>
+                    <div class="grid-item">
+                        <img src="grid_antique_room.png" alt="Antique Room" loading="lazy">
+                        <div class="grid-label">Antique Room</div>
+                    </div>
+                    <div class="grid-item">
+                        <img src="grid_garden.png" alt="Hotel Garden" loading="lazy">
+                        <div class="grid-label">Hotel Garden</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" style="padding: 80px 0; background-color: var(--bg-color);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Our Services</span>
+                    <h2>Experience comfort, convenience, and care</h2>
+                </div>
+                <div class="services-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <!-- Service Items -->
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-wifi-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Wi-Fi</h3>
+                        <p>High-speed internet connectivity throughout the historic premises.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-parking-box-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Parking</h3>
+                        <p>Secure valet parking available for all our guests.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-home-smile-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Housekeeping</h3>
+                        <p>Daily housekeeping ensuring pristine elegance in every room.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-shirt-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Laundry</h3>
+                        <p>Same-day laundry and dry cleaning services for your convenience.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-customer-service-2-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Concierge</h3>
+                        <p>Expert local guides to help you explore Alexandria's treasures.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-cup-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Breakfast</h3>
+                        <p>A lavish Mediterranean breakfast buffet served daily.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-run-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Gym</h3>
+                        <p>Modern fitness center equipped for your workout routine.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-mental-health-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Spa</h3>
+                        <p>Relax and rejuvenate with our exclusive spa treatments.</p>
+                    </div>
+                    <div class="service-item"
+                        style="background: var(--card-bg); padding: 20px; border-radius: 8px; text-align: center;">
+                        <i class="ri-restaurant-line"
+                            style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px; display: block;"></i>
+                        <h3>Dining</h3>
+                        <p>Exquisite fine dining overlooking the Mediterranean Sea.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="amenities">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Why choose us</span>
+                    <h2>Unmatched quality, trust, and service</h2>
+                </div>
+                <div class="amenities-image-grid">
+                    <div class="amenity-grid-item">
+                        <img src="amenity_gym_square.png" alt="Gym Access" loading="lazy">
+                        <div class="amenity-label">Gym Access</div>
+                    </div>
+                    <div class="amenity-grid-item">
+                        <img src="amenity_pool_square.png" alt="Infinity Pool" loading="lazy">
+                        <div class="amenity-label">Infinity Pool</div>
+                    </div>
+                    <div class="amenity-grid-item">
+                        <img src="amenity_spa_square.png" alt="Luxury Spa" loading="lazy">
+                        <div class="amenity-label">Luxury Spa</div>
+                    </div>
+                    <div class="amenity-grid-item">
+                        <img src="amenity_dining_square.png" alt="Fine Dining" loading="lazy">
+                        <div class="amenity-label">Fine Dining</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <div class="faq-layout">
+                    <div class="faq-image">
+                        <img src="faq_lobby_image_1767921859599.png" alt="Hotel Lobby"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                    </div>
+                    <div class="faq-content">
+                        <span class="subtitle">FAQ</span>
+                        <h2>Frequently Asked Questions</h2>
+                        <div class="faq-list">
+                            <details open>
+                                <summary>What amenities are included?</summary>
+                                <p>We offer a wide range of amenities including free Wi-Fi, pool access, gym, spa, and
+                                    daily housekeeping.</p>
+                            </details>
+                            <details>
+                                <summary>Is breakfast included?</summary>
+                                <p>Yes, a complimentary Mediterranean breakfast is included with all room bookings.</p>
+                            </details>
+                            <details>
+                                <summary>Are pets allowed?</summary>
+                                <p>We are a pet-friendly hotel. Please contact us for our pet policy details.</p>
+                            </details>
+                            <details>
+                                <summary>How can I book?</summary>
+                                <p>Booking is easy through our website or mobile app. Simply choose your dates, select
+                                    your stay, and complete the reservation process.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Testimonials</span>
+                    <h2>What our clients say</h2>
+                </div>
+                <div class="testimonials-carousel">
+                    <button class="carousel-btn prev-btn" aria-label="Previous testimonial">
+                        <i class="ri-arrow-left-s-line"></i>
+                    </button>
+                    <div class="testimonials-wrapper">
+                        <div class="testimonial-card active">
+                            <div class="user-info">
+                                <img src="testimonial_avatar_1.webp" alt="Stephen" class="avatar"
+                                    style="object-fit: cover;">
+                                <div>
+                                    <h4>Stephen</h4>
+                                    <p>Local Guide • 27 reviews</p>
+                                </div>
+                            </div>
+                            <div class="stars">★★★★★ <span class="date">6 months ago</span></div>
+                            <p>"The service was impeccable, the amenities were top-notch, and the room was incredibly
+                                comfortable."</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="user-info">
+                                <img src="testimonial_avatar_2.webp" alt="Robert" class="avatar"
+                                    style="object-fit: cover;">
+                                <div>
+                                    <h4>Robert</h4>
+                                    <p>Local Guide • 27 reviews</p>
+                                </div>
+                            </div>
+                            <div class="stars">★★★★★ <span class="date">6 months ago</span></div>
+                            <p>"The attention to detail in the rooms and the welcoming atmosphere made my stay
+                                memorable."
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="user-info">
+                                <img src="testimonial_avatar_2.webp" alt="Robert" class="avatar"
+                                    style="object-fit: cover;">
+                                <div>
+                                    <h4>Ahmed</h4>
+                                    <p>Local Guide • 54 reviews</p>
+                                </div>
+                            </div>
+                            <div class="stars">★★★★ <span class="date">6 months ago</span></div>
+                            <p>"Agmad hotel ro7to."
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="user-info">
+                                <img src="testimonial_avatar_2.webp" alt="Robert" class="avatar"
+                                    style="object-fit: cover;">
+                                <div>
+                                    <h4>Hamada</h4>
+                                    <p>Local Guide • 60 reviews</p>
+                                </div>
+                            </div>
+                            <div class="stars">★★★★★ <span class="date">6 months ago</span></div>
+                            <p>"مشوفتش في الجمال والاهتمام دا."
+                            </p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="user-info">
+                                <img src="testimonial_avatar_2.webp" alt="Robert" class="avatar"
+                                    style="object-fit: cover;">
+                                <div>
+                                    <h4>Robert</h4>
+                                    <p>Local Guide • 27 reviews</p>
+                                </div>
+                            </div>
+                            <div class="stars">★★★★★ <span class="date">6 months ago</span></div>
+                            <p>"The attention to detail in the rooms and the welcoming atmosphere made my stay
+                                memorable."
+                            </p>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next-btn" aria-label="Next testimonial">
+                        <i class="ri-arrow-right-s-line"></i>
+                    </button>
+                    <div class="carousel-dots"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-areas" style="padding: 80px 0; text-align: center;">
+            <div class="container">
+                <span class="subtitle">Service Areas</span>
+                <h2>Explore Our Extensive Service Offerings</h2>
+                <p style="max-width: 600px; margin: 20px auto;">Explore our range of services crafted to enhance your
+                    stay. From daily housekeeping to luxurious amenities, we cater to your every need. Experience
+                    comfort and convenience with every visit.</p>
+                <h3 style="margin-top: 30px; color: var(--accent-color);">Alexandria Corniche</h3>
+                <p>Find your location. Discover your ideal getaway effortlessly—browse our curated stays and enjoy
+                    exceptional comfort and convenience.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div style="color: black; font-family: var(--font-logo);">Le Metropole</div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>570 055777</p>
+                    <p>Corniche Road, Alexandria, Egypt</p>
+                    <p>enteremail1@gmail.com</p>
+                    <p>enteremail2@gmail.com</p>
+                    <p>enteremail3@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="copyright-section">
+        <div class="container">
+            <div class="copyright-content">
+                <p>© 2026 Le Metropole. All Rights Reserved.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="ri-tiktok-fill"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
